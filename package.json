@@ -1,0 +1,40 @@
+{
+  "name": "postal-finder",
+  "version": "1.0.0",
+  "description": "A Postal Address finder through use of google maps and a postal address data list",
+  "keywords": [
+    "finder"
+  ],
+  "homepage": "https://github.com/zuberi04/postal-finder#readme",
+  "bugs": {
+    "url": "https://github.com/zuberi04/postal-finder/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zuberi04/postal-finder.git"
+  },
+  "license": "ISC",
+  "author": "Omar Ali",
+  "type": "module",
+  "main": "main.js",
+  "scripts": {
+    "test": "test"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "geolib": "^3.3.4",
+    "react": "^19.2.1",
+    "react-dom": "^19.2.1",
+    "sequelize": "^6.37.7"
+  },
+  "files.watcherExclude": {
+    "**/.git/objects/**": true,
+    "**/.git/subtree-cache/**": true,
+    "**/node_modules/*/**": true
+  },
+  "devDependencies": {
+    "node-geocoder": "^4.4.1"
+  }
+}
